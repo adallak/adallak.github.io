@@ -7,7 +7,10 @@ bigimg:
 
 ## Book
 Pourahmadi M. and **Dallakyan A.** (forthcoming 2026). Regressions in Covariances, Dependencies and Graphs. CRC Press. [Website: https://rcdg-book.cv](https://rcdg-book.cv/).
-## Under review
+
+## Selected Articles
+
+### Under review
 **Dallakyan A.** and Pourahmadi M. (2026+). Sparse Factor Rotation on the O(k) Manifold. [Paper and Code Available soon]
 
 **Dallakyan A.** (2026+). SmoRe: Smooth Relaxation of l0 regularization. [Available soon] [Python Code](https://github.com/adallak/SmoRe)
@@ -16,7 +19,7 @@ Pourahmadi M. and **Dallakyan A.** (forthcoming 2026). Regressions in Covariance
 
 **Dallakyan A.** and Pourahmadi M. (2026+). Learning Bayesian Networks through Birkhoff Polytope: A Relaxation Method. Available [on the arxiv.](https://arxiv.org/abs/2107.01658) [Python Code](https://codeocean.com/capsule/7189183/tree/v1)
 
-## Peer-reviewed
+### Peer-reviewed
 **Dallakyan A.** and Yang Ni (2025). Generalized Criterion for Identifiability of Additive Noise Models Using Majorization. Proceedings of The 28th International Conference on Artificial Intelligence and Statistics, Available [on the arxiv.](https://arxiv.org/abs/2404.05148) [R Code](https://github.com/adallak/macho)
 
 **Dallakyan A.** (2024). On Learning Time Series Summary DAGs: A Frequency Domain Approach,
