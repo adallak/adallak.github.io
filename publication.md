@@ -8,7 +8,7 @@ bigimg:
 ## Book
 Pourahmadi M. and **Dallakyan A.** (forthcoming 2026). Regressions in Covariances, Dependencies and Graphs. CRC Press. [Website: https://rcdg-book.cv](https://rcdg-book.cv/).
 
-## Selected Articles
+## Selected Publications
 
 ### Under review
 **Dallakyan A.** and Pourahmadi M. (2026+). Sparse Factor Rotation on the O(k) Manifold. [Paper and Code Available soon]
