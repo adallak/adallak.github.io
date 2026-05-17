@@ -15,7 +15,7 @@ Pourahmadi M. and **Dallakyan A.** (forthcoming 2026). Regressions in Covariance
 
 **Dallakyan A.** (2026+). SmoRe: Smooth Relaxation of l0 regularization. [Available soon] [Python Code](https://github.com/adallak/SmoRe)
 
-**Dallakyan A.** and Pourahmadi M. (2026+). Unifying Convex and Non-Convex Graphical Lasso via  a Single Reparametrization. [on the arxiv.](https://arxiv.org/pdf/2403.12357) [R Code](https://github.com/adallak/sglasso) 
+**Dallakyan A.** and Pourahmadi M. (2026+). Unifying Convex and Non-Convex Graphical Lasso via  a Single Reparametrization. Available [on the arxiv.](https://arxiv.org/pdf/2403.12357) [R Code](https://github.com/adallak/sglasso) 
 
 **Dallakyan A.** and Pourahmadi M. (2026+). Learning Bayesian Networks through Birkhoff Polytope: A Relaxation Method. Available [on the arxiv.](https://arxiv.org/abs/2107.01658) [Python Code](https://codeocean.com/capsule/7189183/tree/v1)
 
