@@ -1,0 +1,10 @@
+v 3
+d Stata Radar 0.2.7
+d Offline catalog of Stata tools and AI resources
+d Requires Stata 16 or newer
+f stataradar.ado
+f stataradar.sthlp
+F stataradar_data.dta
+F stataradar.html
+F stataradar_history.dta
+F stataradar_releases.dta

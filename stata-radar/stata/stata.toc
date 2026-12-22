@@ -1,0 +1,3 @@
+v 3
+d Stata Radar
+p stataradar Search a local catalog of Stata tools and AI resources
