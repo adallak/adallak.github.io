@@ -18,7 +18,7 @@ program define stataradar, rclass
     local seq 0
     local slot 0
     local checked "Never"
-    local revision "2026.12.29.1"
+    local revision "2026.12.30.4"
     local origin "Bundled"
     foreach i in 1 2 {
         if !fileexists("`cache'/`i'.ready") continue
